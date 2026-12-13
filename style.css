@@ -50,6 +50,11 @@ nav ul li a {
     font-size: 14px;
 }
 
+nav ul li a:hover {
+    opacity: 0.5;
+
+}
+
 
 
 /*MUJAK*/
@@ -77,6 +82,19 @@ nav ul li a {
 .mujaktext p {
     font-size: 12px;
 }
+
+a {
+    color: #000;
+    text-decoration: none;
+    opacity: 1;
+    transition: .3s ease-in-out;
+}
+
+a:hover {
+    opacity: .5;
+}
+
+
 
 /*HAIR*/
 
@@ -238,7 +256,6 @@ nav ul li a {
     grid-template-columns: repeat(20, 1fr);
     max-width: 1000px;
     margin: 0 auto;
-    padding-bottom: 150px;
 }
 
 .shichigosanimg {
@@ -252,6 +269,9 @@ nav ul li a {
     max-width: 750px;
 }
 
+.shichigosansection2 {
+    padding-bottom: 150px;
+}
 
 .shichigosansection .item1 {
     grid-column: 4/ 13;
@@ -260,6 +280,7 @@ nav ul li a {
     align-items: flex-end;
     align-self: end;
     padding-right: 20px;
+
 }
 
 .shichigosansection .item1 h1 {
@@ -284,7 +305,7 @@ nav ul li a {
 }
 
 .shichigosansection .item3 {
-    grid-column: 1/ 6;
+    grid-column: 2/ 7;
 }
 
 .shichigosansection .item3 img {
@@ -303,6 +324,7 @@ nav ul li a {
 .shichigosansection .item5 {
     grid-column: 4/ 18;
     padding-top: 150px;
+    padding-bottom: 150px;
 }
 
 .shichigosansection .item5 img {
@@ -315,7 +337,7 @@ nav ul li a {
 
 
 .shichigosansection .item6 {
-    grid-column: 3/ 13;
+    grid-column: 1/ 11;
 
 }
 

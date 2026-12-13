@@ -1,0 +1,353 @@
+@charset "UTF-8";
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Zen Kaku Gothic New", sans-serif;
+    font-weight: 300;
+}
+
+body {
+    width: min(100%, 1440px);
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+/* Header Styles */
+.nav {
+    width: min(100%, 1200px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 55px 0 100px 0;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 100px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+
+
+
+/*MUJAK*/
+.mujakimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mujakimg img {
+    max-width: 750px;
+    max-height: 500px;
+}
+
+.mujaktext {
+    width: min(100%, 750px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: 20px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.mujaktext p {
+    font-size: 12px;
+}
+
+/*HAIR*/
+
+
+.hairsection {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hairimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 3/ 7;
+    padding-bottom: 150px;
+}
+
+.hairimg img {
+    max-width: 382px;
+}
+
+.hairsection .item1 {
+    grid-column: 2/ 8;
+    padding-bottom: 150px;
+}
+
+.hairsection .item1 img {
+    max-width: 750px;
+}
+
+.hairsection2 {
+    align-items: center;
+    gap: 30px;
+}
+
+.hairsection .item2 {
+    grid-column: 1/ 5;
+}
+
+.hairsection .item2 img {
+    max-width: 470px;
+}
+
+
+.hairsection .item3 {
+    grid-column: 5/ 9;
+    align-self: end;
+}
+
+
+
+.hairsection .item3 h1 {
+    font-size: 40px;
+}
+
+
+.hairsection .item3 p {
+    font-size: 13px;
+}
+
+.hairsection .item4 {
+    grid-column: 5/ 9;
+    padding-top: 150px;
+}
+
+.hairsection .item4 img {
+    max-width: 700px;
+}
+
+/*WEDDING*/
+.weddingsection {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.weddingimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 150px;
+}
+
+.weddingimg img {
+    max-width: 750px;
+}
+
+.weddingsection .item1 {
+    grid-column: 4/ 15;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    align-self: end;
+    padding-right: 20px;
+}
+
+.weddingsection .item1 h1 {
+    font-size: 20px;
+}
+
+.weddingsection .item1 p {
+    font-size: 13px;
+    text-align: right;
+}
+
+.weddingsection .item2 {
+    grid-column: 15/20;
+    align-self: end;
+}
+
+.weddingsection .item2 img {
+    max-width: 300px;
+}
+
+.weddingsection .item3 {
+    grid-column: 1/ 12;
+    padding-top: 150px;
+    padding-bottom: 150px;
+}
+
+.weddingsection .item3 img {
+    max-width: 600px;
+}
+
+.weddingsection3 {
+    align-items: center;
+}
+
+
+.weddingsection .item4 {
+    grid-column: 3/ 14;
+
+}
+
+.weddingsection .item4 p {
+    font-size: 13px;
+
+}
+
+.weddingsection .item5 {
+    grid-column: 14/ 20;
+}
+
+.weddingsection .item5 img {
+    max-width: 300px;
+}
+
+.weddingsection .item6 {
+    grid-column: 4/ 18;
+    padding-top: 150px;
+}
+
+/*753*/
+.shichigosansection {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 150px;
+}
+
+.shichigosanimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 150px;
+}
+
+.shichigosanimg img {
+    max-width: 750px;
+}
+
+
+.shichigosansection .item1 {
+    grid-column: 4/ 13;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    align-self: end;
+    padding-right: 20px;
+}
+
+.shichigosansection .item1 h1 {
+    font-size: 20px;
+}
+
+.shichigosansection .item1 p {
+    font-size: 13px;
+    text-align: right;
+}
+
+.shichigosansection .item2 {
+    grid-column: 13/21;
+}
+
+.shichigosansection .item2 img {
+    max-width: 400px;
+}
+
+.shichigosansection3 {
+    align-items: center;
+}
+
+.shichigosansection .item3 {
+    grid-column: 1/ 6;
+}
+
+.shichigosansection .item3 img {
+    max-width: 300px;
+}
+
+.shichigosansection .item4 {
+    grid-column: 12/ 20;
+}
+
+.shichigosansection .item4 p {
+    font-size: 13px;
+    text-align: center;
+}
+
+.shichigosansection .item5 {
+    grid-column: 4/ 18;
+    padding-top: 150px;
+}
+
+.shichigosansection .item5 img {
+    max-width: 700px;
+}
+
+.shichigosansection4 {
+    align-items: center;
+}
+
+
+.shichigosansection .item6 {
+    grid-column: 3/ 13;
+
+}
+
+.shichigosansection .item6 p {
+    font-size: 13px;
+    text-align: center;
+}
+
+.shichigosansection .item7 {
+    grid-column: 15/ 21;
+}
+
+.shichigosansection .item7 img {
+    max-width: 300px;
+}
+
+
+
+
+
+
+/* Footer Styles */
+#footer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: min(100%, 1100px);
+    margin: 0 auto;
+    padding-top: 150px;
+    padding-bottom: 30px;
+}
+
+#footer p {
+    font-size: 10px;
+}

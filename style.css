@@ -373,3 +373,58 @@ a:hover {
 #footer p {
     font-size: 10px;
 }
+
+
+/*iphoneSE*/
+@media (max-width: 375px) {
+
+    .nav {
+        padding: 30px 0 30px 0;
+    }
+
+    .nav ul li {
+        margin: 0 10px;
+    }
+
+    .nav ul li a {
+        font-size: 10px;
+    }
+
+
+    body {
+        max-width: 325px;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    main {
+        flex: 1;
+    }
+
+    .mujaktext p {
+        font-size: 8px;
+    }
+
+    #footer {
+        padding: 0px 0px 20px 0px;
+    }
+
+    #footer p {
+        font-size: 8px;
+    }
+
+    .hairimg {
+        padding-bottom: 75px;
+    }
+
+    .hairsection .item1 {
+        padding-bottom: 75px;
+    }
+
+
+    .hairsection .item4 {
+        padding-top: 75px;
+
+    }
+}
